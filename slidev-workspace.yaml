@@ -1,4 +1,4 @@
-baseUrl: /slidev-workspace-starter
+baseUrl: /slides
 
 hero:
   title: Slidev Workspace Starter
@@ -6,4 +6,4 @@ hero:
 
 sidebar:
   title: "My Sidebar"
-  githubUrl: "https://github.com/leochiu-a/slidev-workspace"
+  githubUrl: "https://github.com/DanielLin-git/slides"
