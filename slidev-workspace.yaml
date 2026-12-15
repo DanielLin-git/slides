@@ -1,9 +1,9 @@
 baseUrl: /slides
 
 hero:
-  title: Slidev Workspace Starter
-  description: A starter for Slidev Workspace
+  title: Daniel's Slide Library
+  description: 研究簡報・課程筆記・專題分享
 
 sidebar:
-  title: "My Sidebar"
+  title: "簡報資料庫"
   githubUrl: "https://github.com/DanielLin-git/slides"

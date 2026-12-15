@@ -16,6 +16,9 @@ Sim–Real Mapping of an Image-Based Robot Arm Controller Using Deep Reinforceme
 虛擬到現實的映射：基於影像與深度強化學習的機器手臂控制器
 </h2>
 
+<p class = "publish-journal">
+MDPI Applied Sciences
+</p>
 <p class="cover-author">
 機械碩 315611013 林湘廷
 </p>
@@ -41,14 +44,20 @@ Sim–Real Mapping of an Image-Based Robot Arm Controller Using Deep Reinforceme
 }
 
 .cover-subtitle {
-  margin-top: 28px;
+  margin-top: 14px;
   font-size: 21px;
   line-height: 1.6;
   color: #2563eb;
 }
 
+.publish-journal {
+  margin-top: 21px;
+  font-size: 21px;
+  font-weight: 700
+}
+
 .cover-author {
-  margin-top: 42px;
+  margin-top: 21px;
   font-size: 18px;
 }
 </style>
@@ -64,11 +73,11 @@ Sim–Real Mapping of an Image-Based Robot Arm Controller Using Deep Reinforceme
 <div class="grid grid-cols-2 gap-6 mt-5">
   <div class="flex flex-col items-center">
     <img src="/images/sim_to_real_gap_1.gif" class="h-42 object-contain" />
-    <p class="text-sm text-gray-500 mt-2">模擬環境</p>
+    <p class="text-sm text-gray-500 mt-2">真實環境</p>
   </div>
   <div class="flex flex-col items-center">
     <img src="/images/sim_to_real_gap_2.gif" class="h-42 object-contain" />
-    <p class="text-sm text-gray-500 mt-2">真實環境</p>
+    <p class="text-sm text-gray-500 mt-2">模擬環境</p>
   </div>
 </div>
 
