@@ -68,22 +68,22 @@ MDPI Applied Sciences
 
 ## 模擬與現實的差異（Reality Gap）
 
-深度強化學習（DRL）通常先在模擬環境中訓練，再將學習到的策略部署至真實系統。然而，模擬器與現實世界存在差異，可能使原本有效的策略在真實場景中失效。
+深度強化學習（DRL）通常先在模擬環境中進行訓練，再將學習到的策略部署至真實系統。以影像為例，現實世界的影像，會因為不同的環境造成陰影、遮擋、畸變等等，因模擬器與現實世界存在差異，可能使原本有效的策略在真實場景中失效。
 
-<div class="grid grid-cols-2 gap-6 mt-5">
+<div class="grid grid-cols-2 gap-2 mt-3">
   <div class="flex flex-col items-center">
-    <img src="/images/sim_to_real_gap_1.gif" class="h-42 object-contain" />
+    <img src="/images/sim_to_real_gap_1.gif" class="h-38 object-contain" />
     <p class="text-sm text-gray-500 mt-2">真實環境</p>
   </div>
   <div class="flex flex-col items-center">
-    <img src="/images/sim_to_real_gap_2.gif" class="h-42 object-contain" />
+    <img src="/images/sim_to_real_gap_2.gif" class="h-38 object-contain" />
     <p class="text-sm text-gray-500 mt-2">模擬環境</p>
   </div>
 </div>
 
-<div class="mt-5 rounded-lg bg-blue-50 p-4 text-sm text-blue-900">
+<div class="mt-2 rounded-lg bg-blue-50 p-2 text-sm text-blue-900">
   <strong>作者提出的方法：</strong>
-  利用 CNN 將真實相機影像映射至模擬環境中與策略相對應的影像狀態，結合回饋式深度強化學習（DRL）控制機器手臂，以縮小 Reality Gap。
+  傳統作法是在訓練資料內加入不存在的擾動，使模型不要依賴完美的影像。但作者的作法是將真實影像與訓練好的策略之間加入CNN，找到現實影像的特徵，與模擬環境中與策略相對應狀態的映射，控制機器手臂，縮小因為影像差異的 Reality Gap。
 </div>
 
 <style>
@@ -100,19 +100,9 @@ MDPI Applied Sciences
 
 ---
 
-# 實驗流程
-
-<div class="flex flex-col items-center mt-4">
-  <img src="/images/control_scheme.png"
-       class="w-4/5 max-h-100 object-contain" />
-  <p class="text-sm text-gray-500 mt-3">實驗流程圖</p>
-</div>
-
----
-
 # 研究方法
 
-<div class="grid grid-cols-2 gap-6 mt-3">
+<div class="grid grid-cols-2 gap-3 mt-2">
 
 <div>
 
@@ -124,11 +114,10 @@ MDPI Applied Sciences
 - **Reward：** 根據動作結果提供回饋
 - **策略更新：** 更新神經網路，反覆訓練數十萬次，逐漸學習抓取任務
 
-<div class="mt-3">
+<div class="mt-1">
 
-| 項目 | 實驗設定 |
-|---|---|
 | 研究目標 | 影像控制四軸機械手臂抓取與放置 |
+|---|---|
 | 模擬環境 | MuJoCo |
 | 抓取物體 | 圓柱體 |
 | 物體尺寸 | 高 50 mm、直徑 25 mm |
@@ -162,6 +151,17 @@ MuJoCo 模擬環境
   color: #2563eb;
 }
 </style>
+
+---
+
+# 實驗流程
+
+<div class="flex flex-col items-center mt-4">
+  <img src="/images/control_scheme.png"
+       class="w-4/5 max-h-100 object-contain" />
+  <p class="text-sm text-gray-500 mt-3">實驗流程圖</p>
+</div>
+
 ---
 
 # 實驗結果
