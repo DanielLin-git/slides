@@ -38,7 +38,7 @@ importers:
         specifier: ^1.65.2
         version: 1.65.2
 
-  slides/projects/balencer:
+  slides/projects/balancer:
     dependencies:
       '@slidev/cli':
         specifier: ^53.5.1
@@ -8013,7 +8013,7 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.7)
       lightningcss: 1.33.0
       picomatch: 4.0.7
-      postcss: 8.5.34
+      postcss: 8.5.35
       rolldown: 1.0.0-beta.53
       tinyglobby: 0.2.17
     optionalDependencies:
