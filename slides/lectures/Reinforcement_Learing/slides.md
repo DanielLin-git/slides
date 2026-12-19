@@ -3,6 +3,7 @@ theme: apple-basic
 title: Sim–Real Mapping of an Image-Based Robot Arm Controller Using Deep Reinforcement Learning
 info: Robotics Research Presentation
 transition: slide-left
+author: Daniel Lin
 ---
 
 <!-- 封面 -->

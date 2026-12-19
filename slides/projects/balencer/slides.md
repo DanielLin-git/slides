@@ -17,7 +17,7 @@ author: Daniel Lin
   |Programing Language|Python|
   |Library|OpenCV, Flask|
   |Acturator|mg996r 180 servo motor *3|
-  |Development Board|Raspberry pi 4B, ESP32, PCA9685|
+  |Development Board|Raspberry pi 4B, PCA9685|
   |Sensor|RGB Camera|
   |Control Method| PID control|
 
@@ -32,22 +32,43 @@ author: Daniel Lin
 </div>
 
 
+
+---
+layout: two-cols-header
 ---
 
-# V1 System Architecture
+# System Architecture
 
-<div class="h-full flex flex-col justify-center translate-y-30">
-  <div class="grid grid-cols-2 w-5/5 items-center">
-    <div class="flex flex-col items-center justify-center">
-      <img
-        src="/images/raspi_esp32_tx_rx.png"
-        class="h-36 object-contain"
-      />
-    </div>
-    <div class="mt-2">
-      Raspberry Pi as Master, ESP32 as Slave,
-      communication via Serial (Tx/Rx) protocol.
-    </div>
+::left::
 
-  </div>
+<div class="h-full flex items-center justify-center pr-4">
+  <img
+    src="/images/raspi_pca9685.png"
+    class="w-full max-h-80 object-contain"
+  />
 </div>
+
+::right::
+
+<div class="h-full flex items-center justify-center pl-8">
+  <pre class="text-xs leading-relaxed"><code>balancer
+├── camera.py       # camera initialization
+├── controller.py   # Inverse Kinematic, PID controller
+├── main.py         # entry point
+├── PCA9685.py      # I2C initialization, send PWM signal to servo motor
+├── vision.py       # OpenCV visual recognition
+└── web_stream.py   # GUI</code></pre>
+</div>
+
+---
+
+# Dimension
+
+
+
+---
+
+# Mathmetical Model
+
+
+---
