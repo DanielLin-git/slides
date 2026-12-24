@@ -6,7 +6,7 @@ transition: slide-left
 author: Daniel Lin
 ---
 
-# Features
+# Specification
 
 <div class="grid grid-cols-2 gap-3 mt-2">
 
@@ -70,5 +70,10 @@ layout: two-cols-header
 
 # Mathmetical Model
 
+inverse kinematic
 
 ---
+
+# Comtrol Method
+
+PID control
