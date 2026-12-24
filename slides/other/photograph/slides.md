@@ -1,7 +1,7 @@
 ---
 theme: apple-basic
 title: 攝影集
-info: project delevoment report
+info: 放一些文字、照片
 transition: slide-left
 author: Daniel Lin
 ---
