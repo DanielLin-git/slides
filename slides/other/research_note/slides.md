@@ -53,3 +53,67 @@ Got a nano piezo stage, design a tooling to install the planar coil on top of it
     <img src="/images/nano_piezo_stage.jpg" class="h-70 object-contain" />
     <p class=" mt-2"> PI P-733.3CD XYZ Piezo Nanopositioner</p>
 </div>
+
+---
+
+## 20261112
+  
+
+  using PIMikroMove software to control piezo stage.
+
+
+  <div class="flex flex-col items-center mt-10">
+    <img src="/images/piezo_stage_on_optical_table.jpg" class="h-70 object-contain" />
+    <p class=" mt-2">set up piezo stage</p>
+  </div>
+
+---
+
+## 20261119
+
+function generator output 2Vpp sine wave to excitation coil, receiving coil connect to lock in amplifier output the changing signal.
+
+
+  <div class="flex flex-col items-center mt-10">
+    <img src="/images/lock_in_amplifier.jpg" class="h-70 object-contain" />
+    <p class=" mt-2">setup experiment enviroment</p>
+  </div>
+
+---
+
+## 20261203
+
+design a installing tooling, it can adjust the tilt of coil.
+
+<div class="grid grid-cols-2 gap-2 mt-10">
+  <div class="flex flex-col items-center">
+    <img src="/images/experiment_setup_cad.png" class="h-60 object-contain" />
+  </div>
+  <div class="flex flex-col items-center">
+    <img src="/images/experiment_setup.jpg" class="h-60 object-contain" />
+  </div>
+</div>
+
+---
+
+  <div class="flex flex-col items-center mt-25">
+    <img src="/images/experiment_framework.png" class="h-70 object-contain" />
+    <p class=" mt-2">framefork</p>
+  </div>
+
+---
+
+  <div class="flex flex-col items-center ">
+    <img src="/images/coil_sensoring_UI.jpg" class="h-115 object-contain" />
+    <p class=" mt-2">coil sensoring UI</p>
+  </div>
+
+---
+
+
+<div class="flex flex-col items-center ">
+  <img src="/images/sensoring_data_5micron.jpg" class="h-115 object-contain" />
+  <p class=" mt-2"> sensoring data of step size 5µm</p>
+</div>
+
+---

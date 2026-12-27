@@ -65,6 +65,7 @@ Kenny 的pose 也蠻帥的，不錯
 
 不錯，是張好照片
 
+但是EE在幫我拍的時候，沒對焦~
 ---
 layout: center
 ---
