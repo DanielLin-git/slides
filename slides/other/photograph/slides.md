@@ -106,5 +106,39 @@ layout: center
 
 ---
 
+2019 上海外灘 已經是 七年前了 歲月如梭
+
+當時的國中生如今已經從大學畢業了
+---
+
+<div class="p-3 rounded-lg shadow-xl">
+  <img src="/images/06.jpg" class="max-h-120 object-contain rounded" />
+</div>
 
 ---
+
+因為閃光燈的效果，讓樹葉產生櫻花色
+
+---
+
+<div class="p-3 rounded-lg shadow-xl">
+  <img src="/images/07.jpg" class="max-h-120 object-contain rounded" />
+</div>
+
+---
+
+2024的寒假 參加中橫健行
+
+當時對這個活動沒有什麼想法
+
+但現在會希望能再看一眼那樣的景色，河流切割的峭壁，碧綠神木，朦朧的雲海，湍急的河流
+
+燕子口也因為地震崩塌，無限期暫停開放
+
+很多時候都是這樣，當下不以為然的事物，想要再體驗，就不知道下次是什麼時候了
+
+---
+
+<div class="p-3 rounded-lg shadow-xl">
+  <img src="/images/08.jpg" class="max-h-120 object-contain rounded" />
+</div>
